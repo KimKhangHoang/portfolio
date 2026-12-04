@@ -562,12 +562,6 @@ button.icon-link {
   }
 }
 
-@media (min-width: 60rem) {
-  .mini-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
 .mini {
   display: flex;
   flex-direction: column;

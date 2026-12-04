@@ -267,13 +267,48 @@
           <div class="section__head">
             <h2 id="more-title">More projects</h2>
             <p>
-              These run on your own machine rather than in the browser, so
-              there’s no live demo. You can watch a short recording or read the
-              code on GitHub.
+              These don’t have a page to try in the browser. Each has a demo
+              recording or a link to see it running, and the code is on GitHub.
             </p>
           </div>
 
           <ul class="mini-grid">
+            <li>
+              <article class="mini">
+                <p class="mini__repo">KimKhangHoang/stats-archiver</p>
+                <h3>Stats Archiver</h3>
+                <p>
+                  A daily job that saves traffic for my GitHub repos and visitor
+                  counts for my sites into Postgres, so the history outlives
+                  GitHub’s 14-day limit. Runs on its own in GitHub Actions.
+                </p>
+                <ul class="tags" aria-label="Built with">
+                  <li>Python</li>
+                  <li>PostgreSQL</li>
+                  <li>Docker</li>
+                  <li>GitHub Actions</li>
+                  <li>GitHub API</li>
+                  <li>GoatCounter API</li>
+                </ul>
+                <p class="project__links">
+                  <a
+                    class="button"
+                    href="https://github.com/KimKhangHoang/stats-archiver/actions/workflows/archive.yml"
+                    target="_blank"
+                    rel="noopener"
+                    >View runs<span class="visually-hidden"> of Stats Archiver (opens in a new tab)</span></a
+                  >
+                  <a
+                    class="button button--ghost"
+                    href="https://github.com/KimKhangHoang/stats-archiver"
+                    target="_blank"
+                    rel="noopener"
+                    >Source<span class="visually-hidden"> code for Stats Archiver (opens in a new tab)</span></a
+                  >
+                </p>
+              </article>
+            </li>
+
             <li>
               <article class="mini">
                 <p class="mini__repo">KimKhangHoang/FizzBuzz</p>
